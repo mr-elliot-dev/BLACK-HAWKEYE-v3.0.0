@@ -1,3 +1,30 @@
+
+<div align="center">
+
+
+# 🦅 BLACK HAWKEYE
+
+### Version 3.0.0
+
+**ALL-IN-ONE INFORMATION GATHERING & VULNERABILITY ASSESSMENT TOOLKIT**
+
+![Python](https://img.shields.io/badge/Python-3-blue)
+![Platform](https://img.shields.io/badge/Platform-Kali%20Linux-black)
+![Version](https://img.shields.io/badge/Version-3.0.0-red)
+![License](https://img.shields.io/badge/License-MIT-green)
+
+**Developer: Nur Mohammad**
+
+**Codename: Elliot**
+
+</div>
+
+---
+
+
+
+
+
 # BLACK HAWKEYE v3.0.0
 
 An interactive, authorization-first reconnaissance and basic security-assessment console designed for Kali Linux, with a colored hacker-style terminal interface. The runtime uses Python's standard library; optional development tools are pytest and Ruff.
