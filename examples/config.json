@@ -1,0 +1,8 @@
+{
+  "timeout": 2.0,
+  "workers": 24,
+  "ports": [22, 53, 80, 443, 8080, 8443],
+  "subdomains": ["www", "api", "dev", "staging"],
+  "user_agent": "BlackHawkeye/2.0 (authorized-security-assessment)",
+  "max_body_bytes": 65536
+}

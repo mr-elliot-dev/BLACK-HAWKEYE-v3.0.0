@@ -1,0 +1,18 @@
+{
+  "target": "example.invalid",
+  "started_at": "2026-12-01T00:00:00+00:00",
+  "findings": [
+    {
+      "module": "dns",
+      "title": "DNS addresses",
+      "severity": "info",
+      "detail": "Illustrative sample only; no network scan was performed.",
+      "evidence": {
+        "addresses": [
+          "192.0.2.10"
+        ]
+      }
+    }
+  ],
+  "errors": []
+}

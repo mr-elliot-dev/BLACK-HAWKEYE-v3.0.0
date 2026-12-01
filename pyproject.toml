@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "black-hawkeye"
+version = "3.0.0"
+description = "Interactive, authorization-first reconnaissance console for Kali Linux."
+readme = "README.md"
+requires-python = ">=3.11"
+license = {file = "LICENSE"}
+authors = [{name = "Nur Mohammad"}]
+keywords = ["kali-linux", "reconnaissance", "security-assessment", "networking"]
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: POSIX :: Linux"]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.6"]
+
+[project.scripts]
+black-hawkeye = "black_hawkeye.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["black_hawkeye*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

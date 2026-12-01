@@ -1,0 +1,8 @@
+BLACK HAWKEYE SECURITY ASSESSMENT
+====================================
+Target: example.invalid
+Started: 2026-12-01T00:00:00+00:00
+
+[INFO] DNS addresses (dns)
+Sample report only. No network scan was executed to create this example.
+Evidence: {"addresses": ["192.0.2.10"]}
